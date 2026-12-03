@@ -1,0 +1,104 @@
+<resources>
+    <string name="app_name">StudyTube</string>
+    <string name="app_version_label">Version 1.0.0</string>
+    <string name="tagline_education_only">Focused learning • Zero distractions</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_subscriptions">Subscriptions</string>
+    <string name="nav_you">You</string>
+
+    <!-- Top App Bar -->
+    <string name="cd_studytube_logo">StudyTube Logo</string>
+    <string name="cd_whatsapp_avrendra">Connect with Avrendra on WhatsApp</string>
+    <string name="cd_search">Search educational videos</string>
+    <string name="cd_profile_account">Account and appearance</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="search_placeholder">Search lectures, courses, topics…</string>
+    <string name="search_results_for">Study results for \"%1$s\"</string>
+    <string name="recent_searches">Recent study searches</string>
+    <string name="clear_history">Clear</string>
+
+    <!-- Study Categories & Duration -->
+    <string name="cat_all">All</string>
+    <string name="cat_cs">Computer Science</string>
+    <string name="cat_math">Mathematics</string>
+    <string name="cat_physics">Physics</string>
+    <string name="cat_electronics">Electronics</string>
+    <string name="cat_coding">Coding</string>
+    <string name="cat_exam_prep">Exam Prep</string>
+    <string name="duration_label">Length:</string>
+    <string name="duration_medium">4–20 min</string>
+    <string name="duration_long">20+ min</string>
+    <string name="trusted_channels_badge">Verified Educators</string>
+
+    <!-- Actions & Video Player -->
+    <string name="action_like">Like</string>
+    <string name="action_liked">Liked</string>
+    <string name="action_share">Share</string>
+    <string name="action_ask_avrendra">Ask Avrendra</string>
+    <string name="action_fullscreen">Fullscreen</string>
+    <string name="action_exit_fullscreen">Exit fullscreen</string>
+    <string name="show_more">more</string>
+    <string name="show_less">Show less</string>
+    <string name="up_next_education">Up next in Education</string>
+    <string name="description_title">Description</string>
+    <string name="education_verified_badge">Education</string>
+    <string name="no_related_videos">No related study videos found for this lecture.</string>
+
+    <!-- Subscriptions Tab -->
+    <string name="subs_signed_out_title">Your study subscriptions</string>
+    <string name="subs_signed_out_desc">Sign in with Google to watch the latest lectures and tutorials from your subscribed educational channels.</string>
+    <string name="btn_sign_in_google">Sign in with Google</string>
+    <string name="subs_channels_header">Subscribed channels</string>
+    <string name="subs_all_channels">All channels</string>
+    <string name="subs_empty_title">No educational uploads found</string>
+    <string name="subs_empty_desc">None of your subscribed channels have recent full-length study lectures right now. Tap Refresh to check again.</string>
+
+    <!-- You / Library Tab -->
+    <string name="guest_account_title">StudyTube Learner</string>
+    <string name="guest_account_subtitle">Sign in with Google to sync your likes and playlists</string>
+    <string name="btn_sign_out">Sign Out</string>
+    <string name="section_liked_videos">Liked educational videos</string>
+    <string name="section_playlists">Your playlists</string>
+    <string name="liked_empty">Sign in with Google to see your liked educational videos here.</string>
+    <string name="liked_none_found">You haven\'t liked any educational videos yet.</string>
+    <string name="playlists_empty">Sign in with Google to browse your saved playlists.</string>
+    <string name="playlists_none_found">No playlists found on your account.</string>
+    <string name="playlist_video_count">%1$d videos</string>
+    <string name="playlist_empty_edu">No educational videos found in this playlist.</string>
+
+    <!-- Avrendra WhatsApp Card -->
+    <string name="avrendra_card_title">Connect with Avrendra on WhatsApp</string>
+    <string name="avrendra_card_subtitle">Have a study doubt or want lecture recommendations? Chat directly on WhatsApp.</string>
+    <string name="avrendra_cta">Message on WhatsApp</string>
+
+    <!-- Account, Appearance, About & Privacy Policy -->
+    <string name="account_sheet_title">Account &amp; Preferences</string>
+    <string name="theme_setting_label">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="about_section_title">About StudyTube</string>
+    <string name="about_description">Distraction-free educational video player designed for focused learning across Computer Science, Mathematics, Physics, Electronics, Coding, and Exam Preparation.</string>
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="support_title">Support</string>
+    <string name="btn_close">Close</string>
+    <string name="privacy_policy_body">StudyTube is designed with your privacy and focus first.\n\n1. No Custom Data Collection: StudyTube does not collect, sell, or store your personal information, watch history, or search queries on any external server.\n\n2. Google Sign-In (Optional): You can browse, search, and watch all educational lectures without signing in. If you choose to sign in with Google, StudyTube requests permission solely to display your profile, subscribed educational channels, liked lectures, playlists, and to record likes on videos you choose.\n\n3. Embedded Video Playback: Videos are streamed directly via YouTube\'s privacy-enhanced embed player (youtube-nocookie.com) and are subject to YouTube\'s Terms of Service and Google\'s Privacy Policy.\n\n4. Local Preferences: Theme selection and recent study searches are stored locally on your device and can be cleared anytime.\n\n5. Support &amp; Revoking Access: You can sign out anytime inside the app or revoke permissions in your Google Account settings. For questions or support, tap Support to message Avrendra on WhatsApp.</string>
+
+    <!-- Friendly Errors & Status -->
+    <string name="btn_retry">Retry</string>
+    <string name="error_load_title">Unable to load videos</string>
+    <string name="error_load_desc">Unable to load videos right now. Please check your internet connection and try again.</string>
+    <string name="error_auth_expired_title">Sign in to continue</string>
+    <string name="error_auth_expired_desc">Your Google session expired. Please sign in again to access your subscriptions, likes, and playlists.</string>
+    <string name="blocked_topic_title">Study topics only</string>
+    <string name="blocked_topic_desc">StudyTube only supports educational and study-related topics.</string>
+    <string name="empty_search_title">No educational videos found</string>
+    <string name="empty_search_desc">Try another study topic, subject, or switch the video length filter. StudyTube filters strictly for full-length educational lectures.</string>
+    <string name="sign_in_prompt_like_title">Sign in to like this lecture</string>
+    <string name="sign_in_prompt_like_desc">Sign in with Google so your liked educational videos stay synced with your account.</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="refresh">Refresh</string>
+</resources>

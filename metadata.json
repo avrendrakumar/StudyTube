@@ -1,0 +1,6 @@
+{
+  "name": "StudyTube",
+  "description": "Distraction-free educational YouTube client for focused study, powered directly by the YouTube Data API v3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
